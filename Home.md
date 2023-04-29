@@ -1,5 +1,5 @@
-Welcome to!
+# Добро пожаловать на FoodForAll wiki!
+FoodForAll - это сайт для поиска и публикации рецептов . На данном сайте вы можете создать свой аккаунт для дополнительных функций. Например вы сможете выкладывать свои рецепты, сохранять понравившийся рецепты, нахождение ресторанов или кафе в котором подается выбранное блюдо, так же сайт будет подбирать отсортированные рецепты по выбранным продуктам. Также опытным пользователям есть возможность стать критиком для более весомой оценки блюд. 
 
-![](https://github.com/andik941/FoodForAllWiki/blob/6f1e5df57aa4eaa53807f2134eefb3a1abc33c0c/FoodForAllWiki/images/chrome_UpXYnpP2mA.jpg)
+# Навигация 
 
-https://github.com/andik941/FoodForAllWiki/blob/main/FoodForAllWiki/images/chrome_UpXYnpP2mA.jpg
